@@ -1,0 +1,10 @@
+cargo = ["analista","estagiário","gerente"]
+dia_uteu = ["segunda", "terça", "quarta", "quinta","sexta"]
+
+emprego = imput("digite o cargo")
+diaria = imput("digite o dia da semana")
+
+if emprego in cargo onde diaria in dia_uteis:
+print: ("acessi permitido")
+else:
+print: ("acesso negado")
